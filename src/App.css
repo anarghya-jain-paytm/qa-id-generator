@@ -1,0 +1,193 @@
+.counter { /* [cite: 322] */
+  font-size: 16px; /* [cite: 323] */
+  padding: 5px 10px; /* [cite: 324] */
+  border-radius: 5px; /* [cite: 325] */
+  color: var(--accent); /* [cite: 326] */
+  background: var(--accent-bg); /* [cite: 327] */
+  border: 2px solid transparent; /* [cite: 328] */
+  transition: border-color 0.3s; /* [cite: 328] */
+  margin-bottom: 24px; /* [cite: 329] */
+}
+
+.counter:hover { /* [cite: 330] */
+  border-color: var(--accent-border); /* [cite: 331] */
+}
+
+.counter:focus-visible { /* [cite: 332] */
+  outline: 2px solid var(--accent); /* [cite: 333] */
+  outline-offset: 2px; /* [cite: 334] */
+}
+
+.hero { /* [cite: 335] */
+  position: relative; /* [cite: 336] */
+}
+
+.base, .framework, .vite { /* [cite: 337-339] */
+  inset-inline: 0; /* [cite: 340] */
+  margin: 0 auto; /* [cite: 341] */
+}
+
+.base { /* [cite: 342] */
+  width: 170px; /* [cite: 343] */
+  position: relative; /* [cite: 344] */
+  z-index: 0; /* [cite: 345] */
+}
+
+.framework, .vite { /* [cite: 346, 347] */
+  position: absolute; /* [cite: 348] */
+}
+
+.framework { /* [cite: 349] */
+  z-index: 1; /* [cite: 350] */
+  top: 34px; /* [cite: 352] */
+  height: 28px; /* [cite: 353] */
+  transform: perspective(2000px) rotateZ(300deg) rotateX(44deg) rotateY(39deg) scale(1.4); /* [cite: 354] */
+}
+
+.vite { /* [cite: 355] */
+  z-index: 0; /* [cite: 356] */
+  top: 107px; /* [cite: 357] */
+  height: 26px; /* [cite: 358] */
+  width: auto; /* [cite: 359] */
+  transform: perspective(2000px) rotateZ(300deg) rotateX(40deg) rotateY(39deg) scale(0.8); /* [cite: 360] */
+}
+
+#center { /* [cite: 362] */
+  display: flex; /* [cite: 363] */
+  flex-direction: column; /* [cite: 364] */
+  gap: 25px; /* [cite: 365] */
+  place-content: center; /* [cite: 366] */
+  place-items: center; /* [cite: 367] */
+  flex-grow: 1; /* [cite: 368] */
+}
+
+@media (max-width: 1024px) { /* [cite: 369] */
+  #center {
+    padding: 32px 20px 24px; /* [cite: 370] */
+    gap: 18px; /* [cite: 370] */
+  }
+}
+
+#next-steps { /* [cite: 371] */
+  display: flex; /* [cite: 372] */
+  border-top: 1px solid var(--border); /* [cite: 373] */
+  text-align: left; /* [cite: 373] */
+}
+
+#next-steps > div { /* [cite: 374] */
+  flex: 1 1 0; /* [cite: 375] */
+  padding: 32px; /* [cite: 376] */
+}
+
+@media (max-width: 1024px) { /* [cite: 377] */
+  #next-steps > div {
+    padding: 24px 20px; /* [cite: 378] */
+  }
+}
+
+.icon { /* [cite: 379] */
+  margin-bottom: 16px; /* [cite: 380] */
+  width: 22px; /* [cite: 381] */
+  height: 22px; /* [cite: 382] */
+}
+
+@media (max-width: 1024px) { /* [cite: 383] */
+  #next-steps {
+    flex-direction: column; /* [cite: 384] */
+    text-align: center; /* [cite: 385] */
+  }
+}
+
+#docs { /* [cite: 386] */
+  border-right: 1px solid var(--border); /* [cite: 387] */
+}
+
+@media (max-width: 1024px) { /* [cite: 388] */
+  #docs {
+    border-right: none; /* [cite: 389] */
+    border-bottom: 1px solid var(--border); /* [cite: 390] */
+  }
+}
+
+#next-steps ul { /* [cite: 391] */
+  list-style: none; /* [cite: 392] */
+  padding: 0; /* [cite: 393] */
+  display: flex; /* [cite: 394] */
+  gap: 8px; /* [cite: 395] */
+  margin: 32px 0 0; /* [cite: 396] */
+}
+
+.logo { /* [cite: 397] */
+  height: 18px; /* [cite: 398] */
+}
+
+a { /* */
+  color: var(--text-h); /* [cite: 400] */
+  font-size: 16px; /* [cite: 401] */
+  border-radius: 6px; /* [cite: 402] */
+  background: var(--social-bg); /* [cite: 403] */
+  display: flex; /* [cite: 404] */
+  padding: 6px 12px; /* [cite: 405] */
+  align-items: center; /* [cite: 406] */
+  gap: 8px; /* [cite: 407] */
+  text-decoration: none; /* [cite: 408] */
+  transition: box-shadow 0.3s; /* [cite: 409] */
+}
+
+a:hover { /* [cite: 410] */
+  box-shadow: var(--shadow); /* [cite: 411] */
+}
+
+.button-icon { /* [cite: 412] */
+  height: 18px; /* [cite: 413] */
+  width: 18px; /* [cite: 414] */
+}
+
+@media (max-width: 1024px) { /* [cite: 415] */
+  #next-steps ul {
+    margin-top: 20px; /* [cite: 416] */
+    flex-wrap: wrap; /* [cite: 417] */
+    justify-content: center; /* [cite: 418] */
+  }
+  #next-steps ul li { /* [cite: 419] */
+    flex: 1 1 calc(50% - 8px); /* [cite: 420] */
+  }
+  #next-steps ul a { /* [cite: 423] */
+    width: 100%; /* [cite: 424] */
+    justify-content: center; /* [cite: 425] */
+    box-sizing: border-box; /* [cite: 426] */
+  }
+}
+
+#spacer { /* [cite: 427] */
+  height: 88px; /* [cite: 428] */
+  border-top: 1px solid var(--border); /* [cite: 429] */
+}
+
+@media (max-width: 1024px) { /* [cite: 430] */
+  #spacer {
+    height: 48px; /* [cite: 431] */
+  }
+}
+
+.ticks { /* [cite: 433] */
+  position: relative; /* [cite: 434] */
+  width: 100%; /* [cite: 435] */
+}
+
+.ticks::before, .ticks::after { /* [cite: 436, 437] */
+  content: ''; /* [cite: 438] */
+  position: absolute; /* [cite: 439] */
+  top: -4.5px; /* [cite: 440] */
+  border: 5px solid transparent; /* [cite: 441] */
+}
+
+.ticks::before { /* [cite: 442] */
+  left: 0; /* [cite: 443] */
+  border-left-color: var(--border); /* [cite: 444] */
+}
+
+.ticks::after { /* [cite: 445] */
+  right: 0; /* [cite: 447] */
+  border-right-color: var(--border); /* [cite: 448] */
+}

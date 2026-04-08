@@ -1,0 +1,97 @@
+@import "tailwindcss"; /* [cite: 1] */
+
+:root { /* [cite: 2] */
+  --qatar-maroon: #8D1B3D; /* [cite: 3] */
+  --qatar-white: #ffffff; /* [cite: 4] */
+  --card-blue: #4a90c4; /* [cite: 5] */
+  --card-bg: #eBeef5; /* [cite: 6] */
+  --dark-bg: #0a0c12; /* [cite: 7] */
+  --panel-bg: #111420; /* [cite: 8] */
+  --border:#1e2235; /* [cite: 9] */
+  --accent: #00d4ff; /* [cite: 10] */
+  --accent2: #8d5af9; /* [cite: 11] */
+  --text-dim: #667280; /* [cite: 12] */
+}
+
+* {
+  box-sizing: border-box; /* [cite: 13] */
+  margin: 0; /* [cite: 14] */
+  padding: 0; /* [cite: 15] */
+}
+
+body { /* [cite: 16] */
+  background: var(--dark-bg); /* [cite: 17] */
+  color: #e5e7eb; /* [cite: 18] */
+  font-family: 'DM Sans', sans-serif; /* [cite: 19] */
+  min-height: 100vh; /* [cite: 20] */
+}
+
+::-webkit-scrollbar { width: 6px; } /* [cite: 22] */
+::-webkit-scrollbar-track { background: var(--dark-bg); } /* [cite: 23] */
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; } /* [cite: 24] */
+
+.id-card-overlay { /* [cite: 26] */
+  user-select: none; /* [cite: 27] */
+  -webkit-user-select: none; /* [cite: 28] */
+}
+
+.qa-input { /* [cite: 30] */
+  background: #0d1018; /* [cite: 31] */
+  border: 1px solid var(--border); /* [cite: 32] */
+  border-radius: 6px; /* [cite: 33] */
+  color: #e5e7eb; /* [cite: 34] */
+  font-family: 'JetBrains Mono', monospace; /* [cite: 35] */
+  font-size: 13px; /* [cite: 36] */
+  padding: 8px 12px; /* [cite: 37] */
+  width: 100%; /* [cite: 38] */
+  transition: border-color 0.2s, box-shadow 0.2s; /* [cite: 39] */
+  outline: none; /* [cite: 39] */
+}
+
+.qa-input:focus { /* [cite: 40] */
+  border-color: var(--accent); /* [cite: 41] */
+  box-shadow: 0 0 0 2px rgba(0, 212, 255, 0.1); /* [cite: 42] */
+}
+
+.qa-input::placeholder { /* [cite: 43] */
+  color: var(--text-dim); /* [cite: 44] */
+}
+
+.qa-label { /* [cite: 45] */
+  display: block; /* [cite: 46] */
+  font-size: 11px; /* [cite: 47] */
+  font-weight: 600; /* [cite: 48] */
+  letter-spacing: 0.08em; /* [cite: 49] */
+  text-transform: uppercase; /* [cite: 50] */
+  color: var(--text-dim); /* [cite: 51] */
+  margin-bottom: 6px; /* [cite: 51] */
+}
+
+.section-title { /* [cite: 52] */
+  font-size: 11px; /* [cite: 53] */
+  font-weight: 700; /* [cite: 54] */
+  letter-spacing: 0.12em; /* [cite: 55] */
+  text-transform: uppercase; /* [cite: 56] */
+  color: var(--accent); /* [cite: 57] */
+  border-bottom: 1px solid var(--border); /* [cite: 58] */
+  padding-bottom: 8px; /* [cite: 59] */
+  margin-bottom: 16px; /* [cite: 60] */
+}
+
+@keyframes fadeIn { /* [cite: 61] */
+  from { opacity: 0; transform: translateY(8px); } /* [cite: 62] */
+  to { opacity: 1; transform: translateY(0); } /* [cite: 63] */
+}
+
+.animate-fadeIn { /* [cite: 64] */
+  animation: fadeIn 0.4s ease forwards; /* [cite: 65] */
+}
+
+@keyframes pulse-glow { /* [cite: 66] */
+  0%, 100% { box-shadow: 0 0 0 0 rgba(0, 212, 255, 0); } /* [cite: 67-70] */
+  50% { box-shadow: 0 0 20px 4px rgba(0, 212, 255, 0.15); } /* [cite: 67, 72-74] */
+}
+
+.card-glow { /* [cite: 75] */
+  animation: pulse-glow 3s infinite; /* [cite: 76] */
+}
